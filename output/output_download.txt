@@ -1,0 +1,5 @@
+Baseline: kaggle kernels output andinhlebinh/ds200-model-baseline -p /path/to/dest
+Paper baseline: kaggle kernels output jennaly999/ds200-model-base -p /path/to/dest
+Case 1: kaggle kernels output andinhlebinh/ds200-model-case-1 -p /path/to/dest
+Case 2: kaggle kernels output andinhlebinh/ds200-model-case-2 -p /path/to/dest
+Case 3: kaggle kernels output mintinnguyen/ds200-model-case-3 -p /path/to/dest
